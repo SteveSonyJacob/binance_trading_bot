@@ -1,0 +1,13 @@
+2026-05-19 16:22:14 | INFO  | Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None
+2026-05-19 16:22:14 | INFO  | Request sent | method=POST endpoint=/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1779187934284}
+2026-05-19 16:22:14 | INFO  | Response received | endpoint=/fapi/v1/order status=200 body={"orderId":13161947582,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"5k0hDqPZ2TilSFRa3R6sqz","price":"0.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-05-19 16:22:14 | INFO  | Order success | orderId=13161947582 status=NEW executedQty=0.0000 avgPrice=0.00
+2026-05-19 16:24:38 | INFO  | Placing order | symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=70000.0
+2026-05-19 16:24:38 | INFO  | Request sent | method=POST endpoint=/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'timeInForce': 'GTC', 'timestamp': 1779188078201}
+2026-05-19 16:24:38 | INFO  | Response received | endpoint=/fapi/v1/order status=400 body={"code":-4024,"msg":"Limit price can't be lower than 73024.51."}
+2026-05-19 16:24:38 | ERROR | API error | code=-4024 msg=Limit price can't be lower than 73024.51.
+2026-05-19 16:24:38 | ERROR | API error | Binance API error -4024: Limit price can't be lower than 73024.51.
+2026-05-19 16:24:58 | INFO  | Placing order | symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=74000.0
+2026-05-19 16:24:58 | INFO  | Request sent | method=POST endpoint=/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 74000.0, 'timeInForce': 'GTC', 'timestamp': 1779188098863}
+2026-05-19 16:24:59 | INFO  | Response received | endpoint=/fapi/v1/order status=200 body={"orderId":13161960553,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"QjLrDaJbsklNLjIqhqFxH1","price":"74000.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"up
+2026-05-19 16:24:59 | INFO  | Order success | orderId=13161960553 status=NEW executedQty=0.0000 avgPrice=0.00
